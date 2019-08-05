@@ -7,6 +7,7 @@
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
 * [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenheim](https://github.com/cberkhoff/dominion/wiki/Capital)
+[La compañía](https://github.com/cberkhoff/dominion/wiki/Compania)
 
 Territorios no anexados
 * [Ruska](https://github.com/cberkhoff/dominion/wiki/Ruska)
