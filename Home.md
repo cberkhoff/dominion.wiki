@@ -10,3 +10,5 @@ Sigue las siguientes lineas:
 * **Low magic** gods miracles are a myth and dangerous creatures lurk in the dark.
 
 **Keywords:**
+
+Mundo conocido es dominado por un super-estado referido simplemente como el Imperio que esta inspirado en el Sacro Imperio Romano Germanico, pero simplificado.
