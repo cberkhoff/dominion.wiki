@@ -5,6 +5,11 @@
 
 ## Títulos Nobiliarios
 
+Kaiser
 Príncipes electores
+Duques
+Condes
+Margraves (Mas militar)
+Barones
 
 # Religión
