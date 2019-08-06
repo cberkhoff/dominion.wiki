@@ -13,3 +13,10 @@
 Territorios no anexados
 * [Ruska](https://github.com/cberkhoff/dominion/wiki/Ruska)
 * [Liberia](https://github.com/cberkhoff/dominion/wiki/Liberia)
+
+
+<details><summary>Secreto</summary>
+<p>
+Killer es weak a cagar
+</p>
+</details>
