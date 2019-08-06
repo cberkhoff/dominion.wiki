@@ -6,7 +6,7 @@
 * Orden
 * Pro-imperio y monarquía Kaiser
 * Ejército centralizado
-* Altos impuestos
+* Altos impuestos. Más atribuciones para el gobierno.
 * PJ registrados/miembros 
 * Racista
 
