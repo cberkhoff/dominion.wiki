@@ -6,7 +6,7 @@
 
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
 * [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
-* [Rittenheim](https://github.com/cberkhoff/dominion/wiki/Capital)
+* [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
 
 [La compañía](https://github.com/cberkhoff/dominion/wiki/Compania)
 
