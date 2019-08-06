@@ -1,4 +1,11 @@
+# Partidos políticos
+## Conservadores
+* Pro-imperio y monarquía Kaiser
 
+
+## Renovadores
+* Independencia reinos
+* Libertad de religión
 
 
 # Miembros de la dieta imperial
