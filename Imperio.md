@@ -1,4 +1,6 @@
 # Partidos políticos
+* Imperio polarizado
+
 ## Conservadores
 * Pro-imperio y monarquía Kaiser
 
