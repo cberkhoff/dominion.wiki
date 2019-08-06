@@ -22,12 +22,26 @@
 
 ## Títulos Nobiliarios
 
-Kaiser
-Príncipes electores
-Duques
-Condes
-Margraves (Mas militar)
-Barones
+* Kaiser
+* Príncipes electores
+* Duques
+* Condes
+* Margraves (Mas militar)
+* Barones
+* Caballeros
+
+# Las Órdenes de Caballería
+Bajo el reino del Kaiser, 3 órdenes de caballería destacan, siendo estas posiciones de privilegio y nobleza ganada. Muchos hijos menores de nobles que no tienen cabida en la línea hereditaria familiar parten en viaje para conseguir gloria propia, los más dedicados o afortunados pueden ser reconocidos dentro de las órdenes de caballería oficiales del imperio lo que trae consigo prestigio y soporte.
+
+* **La Sagrada Orden de la Luz**
+**_Heilige Ordnung des Lichts_**. Caballeros religiosos, siguen a Custos, Bellator y Solis como la Triada. Es una orden de caballería aprobada por el imperio y por la iglesia, se consideran héroes y salvadores. Su credo es la justicia y el castigo, dedicados a erradicar la oscuridad. Su símbolo es una espada invertida sobre un sol.
+Los principales seguidores están en Rittenhof, donde se encuentra el Templo Solar.
+
+* **La Inmortal Orden de Hierro**
+**_Unsterbliche Ordnung des Eisens_**. Escuela de oficiales y generales. Guerreros y oficiales del ejército, normalmente condecorados en batallas. Valoran la jerarquía y la estrategia. Sus caballeros son muchas veces considerados como consejeros de nobles y normalmente tienen una división a cargo. Algunas de sus estrategias son consideradas poco éticas pero efectivas, lo que genera polémicas en las cortes. Su símbolo es una torre sobre un escudo.
+
+* **La Ilustrada Orden del Roble**
+**_Aufgeklärt Ordnung der Eiche_**. Caballeros que defienden la comunidad y la gente, generosos, responsables, no siempre combatientes. Su símbolo es un árbol en un círculo. Buscan la educación como medio de iluminación.
 
 # Religión
 Panteón del imperio: Adaptado de gran parte de los dioses de sus propias conquistas. Consta de 10 dioses que rigen dominios de la vida y entorno.
