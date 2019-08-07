@@ -4,6 +4,12 @@
 * [Geografía](https://github.com/cberkhoff/dominion/wiki/Geografia)
 * [Historia](https://github.com/cberkhoff/dominion/wiki/Historia)
 
+<details><summary>[El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)</summary>
+<p>
+* [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
+* [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
+</details>
+
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
 * [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
@@ -18,9 +24,3 @@ Sistema
 * [Razas](https://github.com/cberkhoff/dominion/wiki/Razas)
 * [Clases](https://github.com/cberkhoff/dominion/wiki/Clases)
 * [Trasfondos](https://github.com/cberkhoff/dominion/wiki/Trasfondos)
-
-<details><summary>Secreto</summary>
-<p>
-Berkhoff es weak a cagar
-</p>
-</details>
