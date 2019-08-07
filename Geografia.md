@@ -6,8 +6,9 @@ Con + los regentes electores
 
 * Imperio
   * Reinos / Principados
-    * Lombardia - Granero, redneck
+    * Lombardia (italia) - Granero, redneck
     * Sajonia
+    * Swabia
     * Edel+ - Capital
   * Ducados
     * Rittenhof+ - Caballeros
