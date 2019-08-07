@@ -11,9 +11,13 @@ Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando 
     * Rittenhof - Caballeros
     * Trier
   * Condados
-    * Valle Ruhr - Fabricas (china)
-    * Aquitania
+    * Aquitania - Landlocked, muchos lagos, eclesiastico
   * Marcas (Margraves, militares, fronteras)
-  * Ciudades estados
+  * Ciudades Imperiales Libres - Commercial and defensive confederation of merchant guilds
+    * Hansa - HQ compania
+    * Riga
+    * Stania
+    * Wismar
+    * Ruhr - Fabricas (china)
 * Ruska
 * Liberia
