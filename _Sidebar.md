@@ -4,14 +4,8 @@
 * [Geografía](https://github.com/cberkhoff/dominion/wiki/Geografia)
 * [Historia](https://github.com/cberkhoff/dominion/wiki/Historia)
 
-<details><summary>[El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)</summary>
-<p>
-* [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
-* [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
-</p>
-</details>
-
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
+* [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
 
