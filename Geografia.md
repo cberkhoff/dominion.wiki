@@ -2,19 +2,21 @@
 
 Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando de mando, siendo anexado, etc.
 
+Con + los regentes electores
+
 * Imperio
   * Reinos / Principados
     * Lombardia - Granero, redneck
     * Sajonia
-    * Edel - Capital
+    * Edel+ - Capital
   * Ducados
-    * Rittenhof - Caballeros
+    * Rittenhof+ - Caballeros
     * Trier
   * Condados
-    * Aquitania - Landlocked, muchos lagos, eclesiastico
+    * Aquitania+ - Landlocked, muchos lagos, eclesiastico
   * Marcas (Margraves, militares, fronteras)
   * Ciudades Imperiales Libres - Commercial and defensive confederation of merchant guilds
-    * Hansa - HQ compania
+    * Hansa+ - HQ compania
     * Riga
     * Stania
     * Wismar
