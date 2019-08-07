@@ -44,7 +44,7 @@ Los principales seguidores están en Rittenhof, donde se encuentra el Templo Sol
 **_Aufgeklärt Ordnung der Eiche_**. Caballeros que defienden la comunidad y la gente, generosos, responsables, no siempre combatientes. Su símbolo es un árbol en un círculo. Buscan la educación como medio de iluminación.
 
 # Religión
-Panteón del imperio: Adaptado de gran parte de los dioses de sus propias conquistas. Consta de 10 dioses que rigen dominios de la vida y entorno.
+Panteón del imperio: Politeísta. Adaptado de los dioses de conquistas. No siempre hacen sentido entre sí. Consta de 10 dioses que rigen dominios de la vida y entorno.
 
 * **Artifex:** Dios del arte, fuego y creación, otorga protección y calor, cocina y armas. Adorado por enanos, artistas y artesanos. Se le presenta como un herrero o bárbaro aventurero. Normalmente ligado a la creatividad, artificios y herramientas de calidad.
 * **Bellator:** Dios de la batalla, soldados y mercenarios. Fuerza física encarnada. Hombre musculoso en armadura, Usa una hacha y escudo y le acompaña un águila. Muchas veces se le muestra montado sobre un caballo blanco.
@@ -58,6 +58,7 @@ Panteón del imperio: Adaptado de gran parte de los dioses de sus propias conqui
 * **Solis:** Dios del sol y la juventud. Se le presenta como un hombre joven, de pelo rubio y brillante y torso descubierto, muchas veces con alas blancas. Muchas veces lo reconocen como el hijo de Artifex, quien le forjó el sol para que el lo llevara.
 
 Orden de la Luz: Orden paladínica que sigue a Bellator, Solis y Custos como regentes.
+
 Las Nornas: Luna (Maiden), Mater (Mother), Noctis (Crone). Normalmente seguidas por brujas y druidas.
 
 
