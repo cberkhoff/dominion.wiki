@@ -1,4 +1,4 @@
-Monarquía Electiva. Estado de derecho (se siguen las reglas).
+Monarquía Electiva. Estado de derecho.
 
 Kaiser tiene poder absoluto, puede cambiar leyes a voluntad. Suele apoyarse en miembros de la dieta para  realizar o delegar sus tareas y aconsejarse.
 
@@ -7,7 +7,7 @@ Kaiser electo por:
 Príncipes electores (militares, ciudades libres (CEO compañía suele ser príncipe)).
 Arzobispos príncipes (archbishop).
 
-Gracias a alianzas estratégicas los reinados son quasi hereditarios y se generan dinastías.
+Gracias a alianzas estratégicas los reinados son quasi hereditarios y se generan dinastías. Guerras, traiciones, descontento popular o religioso, mala economía son todos factores que ponen en riesgo la jerarquía.
 
 
 *Dieta imperial* Consistía en la asamblea de los príncipes, laicos y eclesiásticos, de cada uno de los estados imperiales, aquellas entidades cuyos gobernantes, de acuerdo con el uso feudal, no estaban sujetos a ninguna autoridad inferior a la del propio emperador.
