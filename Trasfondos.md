@@ -1,10 +1,13 @@
+
+### Basic Rules/Players Handbook
+
 Acolyte
 
 Charlatan
 
-Criminal
+Criminal-Spy
 
-Entertainer
+Entertainer-Gladiator
 
 Folk Hero
 
@@ -25,11 +28,17 @@ Soldier
 Urchin
 
 
-Other Sources:
+### Other Sources:
 Curse of Strahd
 -Haunted One
 
-Ghost of Saltmarsh
+### Ghost of Saltmarsh
 -Fisher
+-Marine
 -Shipwright
 -Smuggler
+
+### Tomb of Anihiliation
+-Anthropologist
+-Archeologist
+
