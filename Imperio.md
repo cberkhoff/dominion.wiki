@@ -1,3 +1,13 @@
+Monarquía Electiva.
+Kaiser electo por:
+Príncipes electores
+Arzobispos príncipes (archbishop).
+
+
+
+*Dieta imperial* Consistía en la asamblea de los príncipes, laicos y eclesiásticos, de cada uno de los estados imperiales, aquellas entidades cuyos gobernantes, de acuerdo con el uso feudal, no estaban sujetos a ninguna autoridad inferior a la del propio emperador.
+
+
 # Partidos políticos
 * Imperio polarizado
 * Ambos partidos con PJs power (ambos viables)
