@@ -26,9 +26,9 @@
 * Príncipes electores
 * Duques
 * Condes
-* Margraves (Mas militar)
+* Margraves (Mas militar, no hereditario)
 * Barones
-* Caballeros
+* Caballeros (Mas militar, no hereditario)
 
 ### Las Órdenes de Caballería
 Bajo el reino del Kaiser, 3 órdenes de caballería destacan, siendo estas posiciones de privilegio y nobleza ganada. Muchos hijos menores de nobles que no tienen cabida en la línea hereditaria familiar parten en viaje para conseguir gloria propia, los más dedicados o afortunados pueden ser reconocidos dentro de las órdenes de caballería oficiales del imperio lo que trae consigo prestigio y soporte.
