@@ -16,7 +16,7 @@ Con + los regentes electores
     * Aquitania+ - Landlocked, muchos lagos, eclesiastico
   * Marcas (Margraves, militares, fronteras)
   * Ciudades Imperiales Libres - Commercial and defensive confederation of merchant guilds
-    * Hansa+ - HQ compania
+    * Hansa+ - HQ compania. Stock exchange
     * Riga: Diamantes? Religion
     * Wismar
     * Kpatawe (Liberia)
