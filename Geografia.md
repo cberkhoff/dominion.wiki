@@ -9,10 +9,10 @@ Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando 
     * Edel - Capital
   * Ducados
     * Rittenhof - Caballeros
-    * Aquitania
-    * Valle Ruhr - Fabricas (china)
     * Trier
   * Condados
+    * Valle Ruhr - Fabricas (china)
+    * Aquitania
   * Marcas (Margraves, militares, fronteras)
   * Ciudades estados
 * Ruska
