@@ -22,5 +22,6 @@ Con + los regentes electores
     * Kpatawe (Liberia)
     * Ruhr - Fabricas (china)
     * Volgograd (Ruska)
+* La Compañia
 * Ruska
 * Liberia
