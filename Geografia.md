@@ -17,9 +17,10 @@ Con + los regentes electores
   * Marcas (Margraves, militares, fronteras)
   * Ciudades Imperiales Libres - Commercial and defensive confederation of merchant guilds
     * Hansa+ - HQ compania
-    * Riga
-    * Stania
+    * Riga: Diamantes? Religion
     * Wismar
+    * Kpatawe (Liberia)
     * Ruhr - Fabricas (china)
+    * Volgograd (Ruska)
 * Ruska
 * Liberia
