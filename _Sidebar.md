@@ -8,6 +8,7 @@
 <p>
 * [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
+</p>
 </details>
 
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
