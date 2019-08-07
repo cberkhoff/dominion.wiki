@@ -14,9 +14,13 @@ Territorios no anexados
 * [Ruska](https://github.com/cberkhoff/dominion/wiki/Ruska)
 * [Liberia](https://github.com/cberkhoff/dominion/wiki/Liberia)
 
+Sistema
+* [Razas](https://github.com/cberkhoff/dominion/wiki/Razas)
+* [Clases](https://github.com/cberkhoff/dominion/wiki/Clases)
+* [Trasfondos](https://github.com/cberkhoff/dominion/wiki/Trasfondos)
 
 <details><summary>Secreto</summary>
 <p>
-Killer es weak a cagar
+Berkhoff es weak a cagar
 </p>
 </details>
