@@ -2,6 +2,8 @@ El imperio cuenta con 2 calendarios que se ocupan para motivos distintos. El Cal
 
 ## Calendario Legal
 
+365 dias fue el tiempo de peregrinaje del primer emperador
+
 13 Meses de 28 días basados en el ciclo lunar mas un día de calibracion.
 
 En el Imperio este paso está ligado a Luna, la diosa, pero los meses siguen teniendo los nombres antiguos
