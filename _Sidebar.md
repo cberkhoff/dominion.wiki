@@ -5,7 +5,7 @@
 * [Historia](https://github.com/cberkhoff/dominion/wiki/Historia)
 
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
-* [Codigo Legal](https://github.com/cberkhoff/dominion/wiki/Codigo Legal)
+* [Codigo Legal](https://github.com/cberkhoff/dominion/wiki/Codigo-Legal)
 * [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
 
