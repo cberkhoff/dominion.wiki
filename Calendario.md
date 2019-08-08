@@ -31,4 +31,5 @@ Para dar una idea en el pasado:
 * Eras han durado desde dias (5%) a meses (90%) on incluso años (5%)
 * La duracion de las epocas es donde hay menor certeza. Casi nunca acertando al dia del siguiente eclipse, rara vez (30%) al mes pero en generalmente si al año (90%).
 
+Lista de epocas del pasado y sus efectos documentados:
 
