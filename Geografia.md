@@ -12,11 +12,11 @@ Con + los regentes electores
     * Edel+ - Capital
   * Ducados
     * Rittenhof+ - Caballeros
-* * Rittenheim
-* * Adlerhaus
-* * Renand
-* * Orrask
-* * Vorabend
+      * Rittenheim
+      * Adlerhaus
+      * Renand
+      * Orrask
+      * Vorabend
     * Trier
   * Condados
     * Aquitania+ - Landlocked, muchos lagos, eclesiástico
