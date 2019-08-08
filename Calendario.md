@@ -21,9 +21,9 @@ En el Imperio este paso está ligado a Luna, la diosa, pero los meses siguen ten
 
 ## Calendario Eclesiastico
 
-El Imperio no cuenta con regularidad en sus estaciones (Verano, Primavera, etc), temporadas de siembra y cosecha , reproduccion de flora y fauna o incluso catastrofes naturales y plagas. Desde sus origenes fue necesario encontrar un mecanismo para poder predecir como serian las siguientes epocas y prepararse. Este es el objetivo del calendario eclesiastico.
+El Imperio no cuenta con regularidad en sus estaciones (Verano, Primavera, etc), temporadas de siembra y cosecha, reproduccion de flora y fauna o incluso catastrofes naturales y plagas. Desde sus origenes fue necesario encontrar un mecanismo para poder predecir como serian las siguientes epocas y prepararse. Este es el objetivo del calendario eclesiastico.
 
-Se sabe que los eclipses delimitan cada Era y cada era tiene distintas caracteristicas. Es la funcion de las altas esferas del clero determinar, mediante medios misticos y astronomia principalmente, que Eras vienen, su duracion y propiedades. Desafortunadamente este calculo no es exacto y a veces falla incluso por motivos politicos.
+Se sabe que los eclipses delimitan cada Era y cada era tiene distintas caracteristicas. Es la funcion de las altas esferas del clero determinar, mediante medios misticos y astronomia principalmente, que Eras vienen, su duracion y propiedades. Desafortunadamente este calculo no es exacto y a veces falla incluso por motivos politicos. Este calendario es motivo de mucha especulacion y existe todo tipo de misticos que promenten adivinar el futuro.
 
 Para dar una idea en el pasado:
 * 90% de certeza en las carateristica de la siguiente era durante el ecplipse.
