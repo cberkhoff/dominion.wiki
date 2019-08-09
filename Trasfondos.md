@@ -1,44 +1,44 @@
 
 ### Basic Rules/Players Handbook
 
-Acolyte
+* Acolyte
 
-Charlatan
+* Charlatan
 
-Criminal-Spy
+* Criminal-Spy
 
-Entertainer-Gladiator
+* Entertainer-Gladiator
 
-Folk Hero
+* Folk Hero
 
-Guild Artisan-Merchant
+* Guild Artisan-Merchant
 
-Hermit
+* Hermit
 
-Noble-Knight
+* Noble-Knight
 
-Outlander
+* Outlander
 
-Sage
+* Sage
 
-Sailor-Pirate
+* Sailor-Pirate
 
-Soldier
+* Soldier
 
-Urchin
+* Urchin
 
 
 ### Other Sources:
 Curse of Strahd
--Haunted One
+* Haunted One
 
 ### Ghost of Saltmarsh
--Fisher
--Marine
--Shipwright
--Smuggler
+* Fisher
+* Marine
+* Shipwright
+* Smuggler
 
 ### Tomb of Anihiliation
--Anthropologist
--Archeologist
+* Anthropologist
+* Archeologist
 
