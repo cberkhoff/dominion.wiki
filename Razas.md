@@ -2,7 +2,8 @@
 * Raza predominante
 
 # Elfos
-* Viven principalmente en Ruska
+* Viven principalmente en Ruska, existen en otras partes del mundo, en menores cantidades.
+* Idioma inicial es Elfo solamente.
 * Altos elfos son la clase "civilizada" de Ruska
 * Elfos salvajes son los campesinos de Ruska, la gran mayoría
 * Elfos oscuros no son de Ruska. Existen?
