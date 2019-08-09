@@ -1,3 +1,5 @@
+Las siguientes son clases de Dungeons and Dragones 5th Edition. Incluye las clases encontradas en el Player's Handbook y en Xanathar's guide to everything. Se requiere una copia de dichos libros para poder jugarlas.
+
 # Bárbaro
 * Path of the Berserker
 * Path of the Beast Totem
@@ -24,6 +26,12 @@
 * Noctis: Death, Knowledge.
 * Solis: Life, Light.
 
+# Druida
+* Circle of the Land
+* Circle of the Moon
+* Circle of the Shepherd
+* Circle of Dreams
+
 # Guerrero
 * Champion
 * Battlemaster
@@ -33,6 +41,7 @@
 * Arcane Archer
 
 # Monje
+Las artes marciales son extendidas en el imperio, usualmente en monasterios o en arenas imperiales. Muchos atletas y gladiadores persiguen el lograr las proezas del monje.
 * Way of Shadows
 * Way of the Open Hand
 * Way of the Four Elements
@@ -41,6 +50,7 @@
 * Way of the Sun Soul
 
 # Paladin
+Caballeros, nobles y devotos. Guerreros que persiguen una causa y un código.
 * Oath of Devotion
 * Oath of Vengeance
 * Oath of the Ancient
@@ -55,6 +65,7 @@
 * Monster Slayer
 
 # Rogue
+Común ocurrencia en la sociedad, aquellas personas que nacen con talento y son criados sin escrúpulos suelen seguir este camino.
 * Thief
 * Assassin
 * Arcane Trickster
@@ -64,13 +75,15 @@
 * Swashbuckler
 
 # Hechicero
-* Draconinc Bloodline: Probablemente del imperio Dragon
-* Wild Magic
+Aquellos que nacen con la magia en su sangre lo demuestran a temprana edad. 
+* Draconic Bloodline: Probablemente descendientes del antiguo Imperio Dragon. 
+* Wild Magic: 
 * Storm Sorcery
 * Shadow Magic
-* Divine Soul
+* Divine Soul: Suelen ser infundidos por alguna de las deidades, con una de la cual deben identificarse (ver clérigo).
 
 # Brujo
+Aquellos que realizan pactos (conscientemente o no) con criaturas capaces de otorgar poderes son considerados brujos o brujas. La interacción no tiene por que ser evidente para el resto, pero el brujo tiene claro su vínculo con la entidad.
 * Old One
 * Fiend
 * Archfey
@@ -78,12 +91,13 @@
 * Hexblade
 
 # Mago
+El estudio de la magia no está ampliamente extendido en el Imperio, siendo concentrado en 2 corrientes principales: Escuelas y Aprendices. En el caso de las Escuelas, estas son especializadas y muy caras, entrenan a grupos selectos y en privado. Destacan las escuelas en Heiligtum y en el ejército. Los aprendices son aquellos que fueron a estudiar con un maestro del arte, quien a cambio de tareas mundanas y un patronage le enseña sus conocimientos al aprendiz.
 * Abjuration
 * Evocation
-* Illusion
+* Illusion: 
 * Conjuration
-* Necromancy
+* Necromancy: Normalmente no enseñada en las escuelas, suele aprenderse de un maestro.
 * Divination
 * Transmutation
-* War Magic
+* War Magic: Enseñada principalmente en el ejército.
 
