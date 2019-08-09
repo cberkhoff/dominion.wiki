@@ -1,10 +1,19 @@
 Monarquía Electiva. Estado de derecho.
 
+## Iconografia
+
+Themes: Unidad, Ley
+
 Colores: Amarillo negro
+
 Escudo:
+
 Bandera:
+
 Animal? Aguila
 
+
+## Kaiser
 
 Kaiser tiene poder absoluto, puede cambiar leyes a voluntad. Suele apoyarse en miembros de la dieta para  realizar o delegar sus tareas y aconsejarse.
 
