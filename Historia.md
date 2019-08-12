@@ -1,6 +1,24 @@
+ai = Ante Imperium
 
+**Año 544 ai** Establecimiento de la compañia como una empresa mercantil (2 barcos)
 
-Año 0: Consolidación del Imperio
+**Año 21 ai** Nacimiento de Leopold von Edelstauffen
+
+```
+Conquista/anexacion de los 9 reinos.
+
+Antes de esto las fechas son transformadas o aproximadas por la carencia de un calendario único
+```
+
+Año 0: Coronación de Leopold von Edelstauffen (Consolidación del Imperio).
+
+```
+Leopold se casaria y casaria a su hijos de tal manera de asegurar el imperio tras su muerte. Ademas la dieta imperial fue definida de tal forma de mantener el orden por mil años. Mas reinos anexados.
+
+El imperio estaria regido por la ley y propiedad privada lo que hara que la compañia crezca mucho durante estos años, pero seria en el siguiente siglo cuando realmente alcanze su poder global.
+```
+
+Año 72: Muerte del emperador durante el gran eclipse. 
 
 Año 288: Rittenhof es anexado al Imperio
 
