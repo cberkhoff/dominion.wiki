@@ -6,8 +6,8 @@
 * [Calendario](https://github.com/cberkhoff/dominion/wiki/Calendario)
 
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
-* [Codigo Legal](https://github.com/cberkhoff/dominion/wiki/Codigo-Legal)
-* [Capital](https://github.com/cberkhoff/dominion/wiki/Capital)
+* [Leyes del imperio](https://github.com/cberkhoff/dominion/wiki/Codigo-Legal)
+* [Edelsfeld](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
 
 [La compañía](https://github.com/cberkhoff/dominion/wiki/Compania)
