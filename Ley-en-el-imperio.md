@@ -1,6 +1,6 @@
 # Sistema Judicial
 
-No existe un sistema judicial moderno en el imperio, con jueces, policia como tal y separacion de los poderes del estado. Esto implica que muchas veces existian una suerte de ley de la calle. Gente recurriendo a sus familias, agrupaciones o "mercenarios" para resolver rencillas.
+No existe un sistema judicial moderno en el imperio, con jueces, policia como tal y separacion de los poderes legislativo y judicial. Esto implica que muchas veces existian una suerte de ley de la calle. Gente recurriendo a sus familias, agrupaciones o "mercenarios" para resolver rencillas.
 
 En general el ejercito esta dispuesto para mantener el orden, no solo para ir a guerra. Por esto es de suma importancia para los regentes mantener a sus comandantes y al ejercito de su lado.
 
