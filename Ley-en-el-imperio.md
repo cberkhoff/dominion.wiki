@@ -1,13 +1,13 @@
 # Sistema Judicial
 
-No existe un sistema judicial moderno en el imperio, con jueces, policia como tal y separacion de los poderes legislativo y judicial. Esto implica que muchas veces existian una suerte de ley de la calle. Gente recurriendo a sus familias, agrupaciones o "mercenarios" para resolver rencillas.
+No existe un sistema judicial moderno en el imperio, con jueces, policia como tal y separacion de los poderes legislativo y judicial. Esto ha llevado a que impere la "ley de la calle". Gente recurriendo a sus familias, agrupaciones o "mercenarios" para resolver rencillas.
 
-En general el ejercito esta dispuesto para mantener el orden, no solo para ir a guerra. Por esto es de suma importancia para los regentes mantener a sus comandantes y al ejercito de su lado.
+El ejercito esta dispuesto para mantener el orden, no solo para ir a guerra. Por esto es de suma importancia para los regentes mantener a sus comandantes y al ejercito de su lado.
 
 Sin embargo, si existe un Código legal (ver mas abajo) que dicta penalizaciones en caso de que alguien rompa la ley.
 
 En general un afectado tendra que tener audiencia con su señor y este se encargara de (o delegara) aplicar la ley.
-Muchas veces una investigacion tendra que ser llevada acabo, pero el como es llevada acabo dependera de cada caso y el regente. Por la complicacion y costo que esto lleva, muchas veces la gente no va a su regente y prefiere resolver por su cuenta las cosas. Algunos regentes no ponen mayor interes en casos pequeños y estan de acuerdo en que la gente lo solucione por su cuenta.
+Muchas veces una investigacion tendra que ser llevada acabo, pero el como, dependerá caso a caso y de regente. Por la complicacion y costo que esto lleva, muchas veces la gente no va a su regente y prefiere resolver por su cuenta las cosas. Algunos regentes no ponen mayor interes minucias del pueblo y estan de acuerdo en que la gente lo solucione por su cuenta.
 
 La responsabilidad de ejecutar la ley suele residir en el clero de Custos en ciudades done tiene gran influencia, como en Edel. Ejecutar la ley se refiere a escuchar los casos y asignar investigadores si vale la pena y determinar las penas. Arrestar, azotar, asesinar etc es responsabiidad del ejercito.
 
