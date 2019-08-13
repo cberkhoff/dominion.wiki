@@ -1,3 +1,24 @@
+# Sistema Judicial
+
+No existe un sistema judicial moderno en el imperio, con jueces, policia como tal y separacion de los poderes del estado. Esto implica que muchas veces existian una suerte de ley de la calle. Gente recurriendo a sus familias, agrupaciones o "mercenarios" para resolver rencillas.
+
+En general el ejercito esta dispuesto para mantener el orden, no solo para ir a guerra. Por esto es de suma importancia para los regentes mantener a sus comandantes y al ejercito de su lado.
+
+Sin embargo, si existe un Código legal (ver mas abajo) que dicta penalizaciones en caso de que alguien rompa la ley.
+
+En general un afectado tendra que tener audiencia con su señor y este se encargara de (o delegara) aplicar la ley.
+Muchas veces una investigacion tendra que ser llevada acabo, pero el como es llevada acabo dependera de cada caso y el regente. Por la complicacion y costo que esto lleva, muchas veces la gente no va a su regente y prefiere resolver por su cuenta las cosas. Algunos regentes no ponen mayor interes en casos pequeños y estan de acuerdo en que la gente lo solucione por su cuenta.
+
+La responsabilidad de ejecutar la ley suele residir en el clero de Custos en ciudades done tiene gran influencia, como en Edel. Ejecutar la ley se refiere a escuchar los casos y asignar investigadores si vale la pena y determinar las penas. Arrestar, azotar, asesinar etc es responsabiidad del ejercito.
+
+Es bastante comun que los regentes o el clero se apoyen en grupos de investigadores privados para recolectar informacion.
+
+Dos leyes que el gran legislador considero de importancia:
+* Castigar duramente la insurrecion de miembros del comando militar.
+* Permitir la apelacion de casos con un regente de mayor rango. Los castigos a los regentes suelen ser ejemplificadores.
+
+# Código Legal
+
 El castigo por un crimen puede incluir uno o más de lo siguiente, basado en la naturaleza del crimen, contra qué o quién el crimen fue cometido y el registro criminal del condenado:
 
 • Muerte (ejecución pública)
