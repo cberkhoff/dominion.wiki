@@ -18,4 +18,5 @@
 
 ## Hansa
 
-Mayor astillero del imperio
+* Cuartel principal de la compañia
+* Mayor astillero del imperio
