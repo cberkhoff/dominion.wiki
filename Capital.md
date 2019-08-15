@@ -3,6 +3,7 @@
 * Tierra natal del primer emperador Leopold von Edelstauffen.
 * Colinda con Ruska
 * Gran canal que conecta ambos mares.
+* PJ regulados, necesitan carnet.
 
 ## Edel
 
