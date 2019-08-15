@@ -6,6 +6,7 @@
 * Charlatan
 
 * Criminal-Spy
+  * House Rule: Criminals can replace either Game or Thieves tools proficiency for knowing Thieves Cant
 
 * Entertainer-Gladiator
 
