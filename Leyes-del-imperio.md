@@ -19,6 +19,8 @@ Dos leyes que el gran legislador considero de importancia:
 
 # Código Legal
 
+Añadir leyes de PJ. Ocupar poderes sin estar registrado lleva a grandes fees.
+
 El castigo por un crimen puede incluir uno o más de lo siguiente, basado en la naturaleza del crimen, contra qué o quién el crimen fue cometido y el registro criminal del condenado:
 
 • Muerte (ejecución pública)
