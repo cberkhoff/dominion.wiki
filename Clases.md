@@ -27,6 +27,7 @@ Las siguientes son clases de Dungeons and Dragones 5th Edition. Incluye las clas
 * Solis: Life, Light.
 
 # Druida
+House Rule: Druidas pueden reemplazar Druídico por Silvano.
 * Circle of the Land
 * Circle of the Moon
 * Circle of the Shepherd
