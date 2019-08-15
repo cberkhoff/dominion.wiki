@@ -1,3 +1,10 @@
+Imperio tiene unos 2500km de extensión (de UK a Ucrania app). Toma unas 6 semanas en ir de extremo a extremo con buenos supplies, caballos de distancia larga y en verano (https://worldbuilding.stackexchange.com/questions/6411/possible-distance-travelled-by-horse-over-6-weeks).
+
+
+Moats, terreno inundado.
+Gran isla reino.
+
+
 # Estados / Ciudades en la actualidad
 
 Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando de mando, siendo anexado, etc.
