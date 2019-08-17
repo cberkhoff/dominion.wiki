@@ -2,7 +2,12 @@ Imperio tiene unos 2500km de extensión (de UK a Ucrania app). Toma unas 6 seman
 
 
 Moats, terreno inundado.
+
+Volcánico/Coñaripe
+
 Gran isla reino.
+
+Planicie semi desértica
 
 
 # Estados / Ciudades en la actualidad
