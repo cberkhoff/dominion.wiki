@@ -8,20 +8,20 @@ Batalla de los tres emperadores.
 
 **Año 544 ai** Establecimiento de la compañía como una empresa mercantil (2 barcos)
 
-> Otros conquistadores existieron antes, pero Leopold von Edelstauffen fue el primero que pudo alinear los reinos y generar un marco legal/religioso con el cual todos estaban satisfechos.
+> Otros conquistadores existieron antes, pero Kontanze von Edelstauffen fue la primero que pudo alinear los reinos y generar un marco legal/religioso con el cual todos estaban satisfechos. Ademas heredo un reino en excelentes condiciones.
 
-**Año 21 ai** Nacimiento de Leopold von Edelstauffen
+**Año 21 ai** Nacimiento de Kontanze von Edelstauffen
 
 > Conquista/anexación de los 9 reinos.
 
 > Antes de esto las fechas son transformadas o aproximadas por la carencia de un calendario único
 
-**Año 0** Coronación de Leopold von Edelstauffen (Consolidación del Imperio).
+**Año 0** Coronación de Kontanze von Edelstauffen (Consolidación del Imperio).
 
-> Leopold se casaría y casaría a su hijos de tal manera de asegurar el imperio tras su muerte. Ademas la dieta imperial fue definida de tal forma de mantener el orden por mil años. Mas reinos anexados.
-> El imperio estaria regido por la ley y propiedad privada lo que hara que la compañia crezca mucho durante estos años, pero seria en el siguiente siglo cuando realmente alcanze su poder global.
+> Kontanze se casaría y casaría a su hijos de tal manera de asegurar el imperio tras su muerte. Ademas la dieta imperial fue definida de tal forma de mantener el orden por mil años. Mas reinos anexados.
+> El imperio estaria regido por la ley y propiedad privada lo que hara que la compañia crezca mucho durante estos años, pero seria en el siguiente siglo cuando realmente alcanze su poder global. La compañia compro muchos bonos del imperio para solventar la guerra.
 
-**Año 72** Muerte del emperador durante el gran eclipse. 
+**Año 72** Muerte de la emperatriz durante el gran eclipse. 
 
 **Año 272** 3ra Guerra Orca
 
