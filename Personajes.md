@@ -1,0 +1,1 @@
+https://blog.reedsy.com/character-name-generator/medieval/old-german/
