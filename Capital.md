@@ -1,6 +1,6 @@
 * Clima templado y relativamente plano
 * Grandes ciudades
-* Tierra natal del primer emperador Leopold von Edelstauffen.
+* Tierra natal de la primera emperatriz Konstanze von Edelstauffen.
 * Colinda con Ruska
 * Gran canal que conecta ambos mares.
 * PJ regulados, necesitan carnet.
