@@ -2,8 +2,6 @@ ai = Ante Imperium
 
 https://en.m.wikipedia.org/wiki/Government_bond?wprov=sfla1
 
-Batalla de los tres emperadores.
-
 **Año 600 ai** Primera guerra orca (documentada)
 
 **Año 544 ai** Establecimiento de la compañía como una empresa mercantil (2 barcos)
@@ -27,6 +25,8 @@ Batalla de los tres emperadores.
 
 **Año 288** Rittenhof es anexado al Imperio
 
-**Año 456-574** Guerra con Ruska. Termina con armisticio, no paz.
+**Año 524** Batalla de los tres emperadores.
+
+**Año 565-574** Guerra con Ruska. Termina con armisticio, no paz.
 
 **Año 598-605** 4ta y 5ta Guerras Orcas. Batallas en el extremo sur del Imperio.
