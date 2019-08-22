@@ -35,10 +35,13 @@ Pantano
   * Estaño
   * Diamantes son especialmente escasos. Son utiles para ciertos conjuros.
 
+* Esclavos: Orcos, enanos, gnomos.
+
 * Cosas mas inusuales:
   * Especias, seda, incienso
   * pigmentos
   * sulfuro
+  * perfumes, aceites, shampoo
 
 
 # Dominios / Ciudades en la actualidad
