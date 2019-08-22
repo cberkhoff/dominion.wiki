@@ -11,26 +11,29 @@ Planicie semi desértica
 
 # Recursos
 
-* Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc.
+* Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc. Altos para mastiles.
+
+* Vidrio, greda, ladrillos, ceramica
 
 * Granito. Piedra caliza, marmol
 
-* Grano, frutas, papas
+* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas 
 
 * Animales(pollos, chanchos, pezcado), pieles, carne, marfil
   * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco).
   * ovejas, lana
 
-* Minerales preciosos:
-  * Hierro, carbon, tungsteno (acero japones)
-  * Oro, Plata, Cobre, etc
+* Minerales:
+  * sal
+  * Hierro, carbon
+  * Oro, Plata, Cobre, etc (tungsteno)
   * Diamantes son especialmente escasos. Son utiles para ciertos conjuros.
 
 * Cosas mas inusuales:
   * Especias, seda, incienso
-  * Pigmentos
-
-# Estados / Ciudades en la actualidad
+  * pigmentos
+  * sulfuro
+# Dominios / Ciudades en la actualidad
 
 Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando de mando, siendo anexado, etc.
 
