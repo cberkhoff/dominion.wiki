@@ -1,14 +1,15 @@
 Reino libre que, si bien rinde tributo al imperio, tiene cierta independencia de manejo dada su geografía protectiva. Gracias a su alianza con la familia real, no tiene grandes conflictos políticos.
 
-
 **Capital**: Veledia
 Ejército no muy poderoso, pero con el apoyo de mercenarios.
 
-
-# Ciudades:
-* Veledia: Capital, puerto
-* Caldenia: Pueblo a las orillas del Devril
-* Ildamar: Puerto
+# Ciudades y pueblos:
+* Veledia: Capital
+* Livonia: Baronía
+  * Elevor
+  * Grevan
+  * Caldenia: Pueblo a las orillas del Devril
+* Ildamar
 
 
 #Geografía:
