@@ -29,6 +29,10 @@ Gracias a alianzas estratégicas los reinados son quasi hereditarios y se genera
 
 # Economia
 
+Intercambio principalmente por trueque. No hay una moneda unica sino que cada dominio tiene su propia. Estas moneda tiene su valor por el mineral del que estan compuestas. Los impuestos y pagos a los senores feudales son en trigo/animales/etc.
+
+La compañia tiene papel moneda, pero el gobierno no la legitimiza. Independiente de ello, por su enorme alcance esta moneda es bastante practica.
+
 Respeto a la propiedad privada y generalmente economia robusta. Ha recurrido a Government Bonds para financiar guerras (https://en.m.wikipedia.org/wiki/Government_bond)
 
 # Partidos políticos
