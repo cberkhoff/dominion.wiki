@@ -1,5 +1,9 @@
 ai = Ante Imperium
 
+https://en.m.wikipedia.org/wiki/Government_bond?wprov=sfla1
+
+Batalla de los tres emperadores.
+
 **Año 600?** Primera guerra orca (documentada)
 
 **Año 544 ai** Establecimiento de la compañia como una empresa mercantil (2 barcos)
