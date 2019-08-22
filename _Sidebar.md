@@ -10,6 +10,8 @@
 * [Leyes del imperio](https://github.com/cberkhoff/dominion/wiki/Leyes-del-imperio)
 * [Edelsfeld](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
+* [Andurias](https://github.com/cberkhoff/dominion/wiki/Andurias)
+
 
 [La compañía](https://github.com/cberkhoff/dominion/wiki/Compania)
 
