@@ -4,6 +4,7 @@
 * [Geografía](https://github.com/cberkhoff/dominion/wiki/Geografia)
 * [Historia](https://github.com/cberkhoff/dominion/wiki/Historia)
 * [Calendario](https://github.com/cberkhoff/dominion/wiki/Calendario)
+* [Personajes](https://github.com/cberkhoff/dominion/wiki/Personajes)
 
 [El Imperio](https://github.com/cberkhoff/dominion/wiki/Imperio)
 * [Leyes del imperio](https://github.com/cberkhoff/dominion/wiki/Leyes-del-imperio)
