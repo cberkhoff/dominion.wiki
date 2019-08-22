@@ -17,7 +17,9 @@ ai = Ante Imperium
 > Kontanze se casaría y casaría a su hijos de tal manera de asegurar el imperio tras su muerte. Ademas la dieta imperial fue definida de tal forma de mantener el orden por mil años. Mas reinos anexados.
 > El imperio estaria regido por la ley y propiedad privada lo que hara que la compañia crezca mucho durante estos años, pero seria en el siguiente siglo cuando realmente alcanze su poder global. La compañia compro muchos bonos del imperio para solventar la guerra.
 
-**Año 72** Muerte de la emperatriz durante el gran eclipse. 
+**Año 72** Muerte de la emperatriz durante el gran eclipse.
+
+**Año 73** El año de los 5 emperadores. Tras la muerte de la emperatriz Konstanze, una serie de asesinatos a sus hijos intentaron dejar al imperio sin emperador, finalmente Leopold von Edelstauffen, nieto de la emperatriz (primogénito de su tercer hijo) logró consolidar su lugar en el trono, desenmascarando la conspiración para acabar con su familia por parte de La Compañía.
 
 **Año 272** 3ra Guerra Orca
 
