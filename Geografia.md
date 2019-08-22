@@ -9,6 +9,22 @@ Gran isla reino.
 
 Planicie semi desértica
 
+# Recursos
+
+* Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc.
+
+* Grano, frutas
+
+* Animales, pieles, carne, marfil
+  * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco).
+
+* Minerales preciosos:
+  * Oro, Plata, Cobre, etc
+  * Diamantes son especialmente escasos. Son utiles para ciertos conjuros.
+
+* Cosas mas inusuales:
+  * Especias, seda, incienso
+  * Pigmentos
 
 # Estados / Ciudades en la actualidad
 
