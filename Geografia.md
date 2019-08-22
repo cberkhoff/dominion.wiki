@@ -13,15 +13,18 @@ Planicie semi desértica
 
 * Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc. Altos para mastiles.
 
+* Papel, papiros.
+
 * Vidrio, greda, ladrillos, ceramica
 
 * Granito. Piedra caliza, marmol
 
-* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas 
+* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas. Uvas para el vino
 
 * Animales(pollos, chanchos, pezcado), pieles, carne, marfil
   * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco).
   * ovejas, lana
+  * lacteos
 
 * Minerales:
   * sal
