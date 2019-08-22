@@ -32,6 +32,7 @@ Pantano
   * sal
   * Hierro, carbon
   * Oro, Plata, Cobre, etc (tungsteno)
+  * Estaño
   * Diamantes son especialmente escasos. Son utiles para ciertos conjuros.
 
 * Cosas mas inusuales:
@@ -51,6 +52,7 @@ Con 👑 los regentes electores
     * Lombardia (italia) - Granero, redneck
     * Sajonia
     * Swabia
+    * Andurias (España)
     * Edelsfeld
       * 👑 Edel: Capital
       * 👑 Hansa:
