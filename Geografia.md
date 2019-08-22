@@ -13,12 +13,16 @@ Planicie semi desértica
 
 * Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc.
 
-* Grano, frutas
+* Granito. Piedra caliza, marmol
 
-* Animales, pieles, carne, marfil
+* Grano, frutas, papas
+
+* Animales(pollos, chanchos, pezcado), pieles, carne, marfil
   * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco).
+  * ovejas, lana
 
 * Minerales preciosos:
+  * Hierro, carbon, tungsteno (acero japones)
   * Oro, Plata, Cobre, etc
   * Diamantes son especialmente escasos. Son utiles para ciertos conjuros.
 
