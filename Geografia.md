@@ -9,6 +9,8 @@ Gran isla reino.
 
 Planicie semi desértica
 
+Pantano
+
 # Recursos
 
 * Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc. Altos para mastiles.
@@ -19,7 +21,7 @@ Planicie semi desértica
 
 * Granito. Piedra caliza, marmol
 
-* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas. Uvas para el vino
+* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas. Uvas para el vino. Arroz
 
 * Animales(pollos, chanchos, pezcado), pieles, carne, marfil
   * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco).
@@ -36,6 +38,8 @@ Planicie semi desértica
   * Especias, seda, incienso
   * pigmentos
   * sulfuro
+
+
 # Dominios / Ciudades en la actualidad
 
 Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando de mando, siendo anexado, etc.
