@@ -13,22 +13,23 @@ Pantano
 
 # Recursos
 
-* Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc. Altos para mastiles.
+* Madera y aserraderos. En general se buscaban las maderas derechas (menos capacidad de procesarlas). Barcos, edificios, muebles, etc. Altos para mástiles.
 
-* Papel, papiros.
+* Papel, papiros, pergaminos.
 
-* Vidrio, greda, ladrillos, ceramica
+* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas. Uvas para el vino. Arroz (?). Tubérculos (Turnips, zanahorias, remolacha, nabos). Coles (Repollo, lechuga)
 
-* Granito. Piedra caliza, marmol
-
-* Grano, frutas, papas (nuevo mundo). Plantas fibrosas para cuerdas. Uvas para el vino. Arroz
-
-* Animales(pollos, chanchos, pezcado), pieles, carne, marfil
-  * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco).
-  * ovejas, lana
-  * lacteos
+* Animales(pollos, chanchos, pescado), pieles, carne, marfil
+  * Caballos. En especial destreros (https://es.wikipedia.org/wiki/Destrero) y caballos de viaje (saltan poco). (carne)
+  * ovejas (lana, carne, lácteos)
+  * Vacas (carne, cuero, lácteos, transporte (bueyes))
+  * Cabras (carne, cuero, lácteos)
+  * Chanchos (carne, cuero)
+  * Pesca (hay granjas?)
 
 * Minerales:
+  * Vidrio, greda, ladrillos, ceramica
+  * Granito. Piedra caliza, marmol
   * sal
   * Hierro, carbon
   * Oro, Plata, Cobre, etc (tungsteno)
@@ -46,7 +47,7 @@ Pantano
 
 # Dominios / Ciudades en la actualidad
 
-Territorios imperiales han sido bien dinamicos a lo largo del tiempo. Cambiando de mando, siendo anexado, etc.
+Territorios imperiales han sido bien dinámicos a lo largo del tiempo. Cambiando de mando, siendo anexado, etc.
 
 Con 👑 los regentes electores
 
