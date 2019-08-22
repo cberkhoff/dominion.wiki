@@ -77,3 +77,12 @@ Con 👑 los regentes electores
 * La Compañia
 * Ruska
 * Liberia
+
+Orden teutonica
+Nispoci
+Friedbeck
+Darmland
+Strandald
+Stamor
+Brailusea
+Aravosk
