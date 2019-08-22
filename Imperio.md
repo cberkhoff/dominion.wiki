@@ -27,6 +27,9 @@ Gracias a alianzas estratégicas los reinados son quasi hereditarios y se genera
 
 *Dieta imperial* Consistía en la asamblea de los príncipes, laicos y eclesiásticos, de cada uno de los estados imperiales, aquellas entidades cuyos gobernantes, de acuerdo con el uso feudal, no estaban sujetos a ninguna autoridad inferior a la del propio emperador.
 
+# Economia
+
+Respeto a la propiedad privada y generalmente economia robusta. Ha recurrido a Government Bonds para financiar guerras (https://en.m.wikipedia.org/wiki/Government_bond)
 
 # Partidos políticos
 * Imperio polarizado
