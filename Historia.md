@@ -1,7 +1,5 @@
 ai = Ante Imperium
 
-https://en.m.wikipedia.org/wiki/Government_bond?wprov=sfla1
-
 **Año 600 ai** Primera guerra orca (documentada)
 
 **Año 544 ai** Establecimiento de la compañía como una empresa mercantil (2 barcos)
