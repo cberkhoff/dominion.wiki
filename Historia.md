@@ -25,7 +25,7 @@ ai = Ante Imperium
 
 **Año 288** Rittenhof es anexado al Imperio
 
-**Año 524** Batalla de los tres emperadores.
+**Año 524** Batalla de los tres emperadores (todos mueren).
 
 **Año 565-574** Guerra con Ruska. Termina con armisticio, no paz.
 
