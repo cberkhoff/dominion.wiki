@@ -1,5 +1,7 @@
 Monarquía Electiva. Estado de derecho.
 
+El imperio no es una entidad cohesiva, sino que más una especie de confederación con un poder central muchas veces simbólico (dependiendo del emperador).
+
 ## Iconografia
 
 Themes: Unidad, Ley
