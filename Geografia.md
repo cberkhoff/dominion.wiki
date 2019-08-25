@@ -81,6 +81,10 @@ Midwest
 
 Theme: Aleman
 
+#### Dreibrunn
+
+Muchos rios
+
 
 #### Orden Inmortal Hierro
 
@@ -140,6 +144,8 @@ Theme: Aleman?
 
 
 #### 👑 Aquitania
+
+Transilvania
 
 Landlocked, muchos lagos, eclesiástico
 
