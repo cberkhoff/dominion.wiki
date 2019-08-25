@@ -145,6 +145,10 @@ Landlocked, muchos lagos, eclesiástico
 
 Heiligtum: En el medio de un lago, unido por un único puente de 1 Km de longitud y 2 Golems de Hierro a la entrada. Ciudad amurallada destacada por sus escribanos y magos. Es un lugar dedicado a la preservación del conocimiento. Librerías fantásticas y secretas. Originalmente era la torre de un mago que comenzó a tomar aprendices (Se dice que se obsesionó con la muerte y terminó convirtiéndose en un Lich). La industria de la ciudad incluye la creación de papel, libros, vidrio colorido, pociones, mecanismos (relojería principalmente) y joyería fina.
 
+
+
+
+# Stuff
   * Marcas (Margraves, militares, fronteras)
   * Ciudades Imperiales Libres - Commercial and defensive confederation of merchant guilds
     * Hansa - HQ compania. Stock exchange
