@@ -81,6 +81,12 @@ Midwest
 
 Theme: Aleman
 
+#### Drachen
+
+Escocia / Stonehedge.
+
+Antiguo imperio dragonborn?
+
 #### Dreibrunn
 
 Muchos rios
@@ -107,6 +113,8 @@ Theme: Burgundi
 Clima/terreno: Caluroso, mediterraneo.
 
 Theme: Italino.
+
+Hartos tiefling
 
 #### Montferrat
 
