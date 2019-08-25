@@ -51,26 +51,99 @@ Territorios imperiales han sido bien dinámicos a lo largo del tiempo. Cambiando
 
 Con 👑 los regentes electores
 
-* Imperio
-  * Reinos / Principados
-    * Lombardia (italia) - Granero, redneck
-    * Sajonia
-    * Swabia
-    * Andurias (España)
-    * Edelsfeld
-      * 👑 Edel: Capital
-      * 👑 Hansa:
-  * Ducados
-    * 👑Rittenhof - Caballos y caballeros
-      * Rittenheim
-      * Adlerhaus
-      * Renand
-      * Orrask
-      * Vorabend
-    * Trier
-  * Condados
-    * 👑 Aquitania - Landlocked, muchos lagos, eclesiástico
-      * Heiligtum: En el medio de un lago, unido por un único puente de 1 Km de longitud y 2 Golems de Hierro a la entrada. Ciudad amurallada destacada por sus escribanos y magos. Es un lugar dedicado a la preservación del conocimiento. Librerías fantásticas y secretas. Originalmente era la torre de un mago que comenzó a tomar aprendices (Se dice que se obsesionó con la muerte y terminó convirtiéndose en un Lich). La industria de la ciudad incluye la creación de papel, libros, vidrio colorido, pociones, mecanismos (relojería principalmente) y joyería fina.
+## Imperio
+
+#### Holstein
+
+Canteras
+
+Theme: Aleman
+
+#### Loedenitz
+
+Theme: Rep. Checa, Polaco
+
+#### Stamor
+
+Inglaterra
+
+#### Aravosk
+
+Gran bosque
+
+#### Skablitz
+
+Theme: Rep. Checa, Polaco
+
+#### Darmland
+
+Midwest
+
+Theme: Aleman
+
+
+#### Orden Inmortal Hierro
+
+Como la orden teutonica
+
+#### Friessen
+
+Holanda
+
+Pantanoso, Diques
+
+#### La Bresse
+
+Theme: Burgundi
+
+#### Trier
+
+#### Nispocci
+
+Clima/terreno: Caluroso, mediterraneo.
+
+Theme: Italino.
+
+#### Montferrat
+
+Clima/terreno: Volcanico, coñaripe 
+
+Theme: Frances?
+
+#### Andurrias
+
+Clima: Caluroso
+
+Theme: Español
+
+#### Novarra
+
+Theme: Español
+
+#### Edelsfeld
+👑 Edel: Actual Capital
+
+#### 👑 Hansa
+Ciudad libre. HQ.
+
+
+#### 👑Rittenhof
+
+Caballos y caballeros
+Theme: Aleman?
+
+* Rittenheim
+* Adlerhaus
+* Renand
+* Orrask
+* Vorabend
+
+
+#### 👑 Aquitania
+
+Landlocked, muchos lagos, eclesiástico
+
+Heiligtum: En el medio de un lago, unido por un único puente de 1 Km de longitud y 2 Golems de Hierro a la entrada. Ciudad amurallada destacada por sus escribanos y magos. Es un lugar dedicado a la preservación del conocimiento. Librerías fantásticas y secretas. Originalmente era la torre de un mago que comenzó a tomar aprendices (Se dice que se obsesionó con la muerte y terminó convirtiéndose en un Lich). La industria de la ciudad incluye la creación de papel, libros, vidrio colorido, pociones, mecanismos (relojería principalmente) y joyería fina.
 
   * Marcas (Margraves, militares, fronteras)
   * Ciudades Imperiales Libres - Commercial and defensive confederation of merchant guilds
