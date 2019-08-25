@@ -85,10 +85,27 @@ Con 👑 los regentes electores
 * Liberia
 
 Orden teutonica
+
 Nispoci
-Friedbeck
+
+Maghiar
+
+La Bresse
+
+Friesen (pron. Frisen)
+
 Darmland
-Strandald
+
 Stamor
+
 Brailusea
+
 Aravosk
+
+Novarra
+
+Montferrat
+
+Alba
+
+Holstein
