@@ -175,28 +175,6 @@ Heiligtum: En el medio de un lago, unido por un único puente de 1 Km de longitu
 * Ruska
 * Liberia
 
-Orden teutonica
-
-Nispoci
-
-Maghiar
-
-La Bresse
-
-Friesen (pron. Frisen)
-
-Darmland
-
-Stamor
-
-Brailusea
-
-Aravosk
-
-Novarra
-
-Montferrat
-
 Alba
 
-Holstein
+Biarritz, fracia
