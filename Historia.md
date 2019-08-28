@@ -21,6 +21,8 @@ ai = Ante Imperium
 
 **Año 73** El año de los 5 emperadores. Tras la muerte de la emperatriz Konstanze, una serie de asesinatos a sus hijos intentaron dejar al imperio sin emperador, finalmente Leopold von Edelstauffen, nieto de la emperatriz (primogénito de su tercer hijo) logró consolidar su lugar en el trono, desenmascarando la conspiración para acabar con su familia por parte de La Compañía.
 
+Compañía crea su moneda fiat
+
 **Año 272** 3ra Guerra Orca
 
 **Año 288** Rittenhof es anexado al Imperio
