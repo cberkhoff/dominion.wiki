@@ -6,13 +6,13 @@ Se les considera medianamente religiosos, La Orden de la Luz tiene gran presenci
 Al no tener portales el Conglomerado no tiene demasiada influencia.
 Tienen soldados (caballeros) bien entrenados y leales. Muchas veces deben cultivar sus principios así como su capacidad marcial. El honor es una métrica de valía.
 
-En el 605, hace 12 años, tuvieron lugar las Guerras Orcas, donde en un intento por limpiar las tribus del lugar se realizaron varias operaciones militares. Sin embargo lo que no se encuentra escrito en los libros de historia del ducado es el uso de derivados de la Adormidera para mermar las fuerzas orcas.
+En el 605, hace 12 años, tuvo lugar la 5ta Guerra Orca, donde en un intento por limpiar las tribus del lugar se realizaron varias operaciones militares. Sin embargo lo que no se encuentra escrito en los libros de historia del ducado es el uso de derivados de la Adormidera para mermar las fuerzas enemigas.
 
 ## Ritterheim 
 Es la capital de la región y es una de las ciudades más grandes del imperio. El centro es espacioso, amurallado y hecho principalmente de piedra. 2 Construcciones destacan y compiten por el horizonte: El Palacio y la Catedral.
 
 ## Adlerhaus 
-Es una ciudad más pequeña pero bastante adinerada. Se encuentra en las faldas de la Montañas de los Perdidos y su terreno no es tan plano como los demás, pero minas de hierro y estaño le permiten mantener una economía saludable. Su escudo es un Águila con una espada en sus garras.
+Es una ciudad más pequeña pero bastante adinerada. Se encuentra en las faldas de la Montañas de los Perdidos y su terreno no es tan plano como los demás, pero minas de hierro y estaño le permiten mantener una economía saludable. Otro de sus lugares de interés es el Santuario del Sol, dedicado a Solis, el cual hace la veces de orfanato, monasterio y templo de Adlerhaus. Su escudo es un Águila con una espada en sus garras.
 
 ## Renand
 Es un centro de entrenamiento de soldados y caballeros, más allá de la caballería como tal, conocido como la cuna de los héroes. Su escudo es un pegaso dorado sobre campo azul y los cadetes se les conoce como la Brigada Pegaso. Se encuentra la Cordillera de los Perdidos.
