@@ -12,7 +12,7 @@ Ejército no muy poderoso, pero con el apoyo de mercenarios.
 * Ildamar
 
 
-#Geografía:
+# Geografía:
 * Montañas de los Perdidos 
 * Paso de Silfgar (apto para caballos). Se encuentra bloqueado.
 * Lamento del Soldado (inicio del Río Devril)
