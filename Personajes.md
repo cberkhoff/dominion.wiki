@@ -1,6 +1,13 @@
 ## Nombres
 https://blog.reedsy.com/character-name-generator/medieval/old-german/
 
-Leopold
+* Emperador Leopold von Edelstauffen (Die Weiss) (542-): Actual emperador, 
+* * Príncipe Lothar (565-): Primogénito del emperador y primer heredero.
+* * Príncipe Nikolaus Burke (572-): Segundo hijo del emperador (segundo heredero)
+* * Elva Kullen (): Prima de Leopold, héroe de guerra y general del ejército imperial.
 
-# Konstanze Brunhilde von Edelstauffen
+
+
+
+
+# Konstanze Brunhilde von Edelstauffen (21ai-72)
