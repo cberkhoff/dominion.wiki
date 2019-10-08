@@ -8,6 +8,12 @@ Tienen soldados (caballeros) bien entrenados y leales. Muchas veces deben cultiv
 
 En el 605, hace 12 años, tuvo lugar la 5ta Guerra Orca, donde en un intento por limpiar las tribus del lugar se realizaron varias operaciones militares. Sin embargo lo que no se encuentra escrito en los libros de historia del ducado es el uso de derivados de la Adormidera para mermar las fuerzas enemigas.
 
+# Iconografía
+* Animal: Caballo
+* Colores: Azul y Blanco
+
+# Ciudades
+
 ## Ritterheim 
 Es la capital de la región y es una de las ciudades más grandes del imperio. El centro es espacioso, amurallado y hecho principalmente de piedra. 2 Construcciones destacan y compiten por el horizonte: El Palacio y la Catedral.
 
