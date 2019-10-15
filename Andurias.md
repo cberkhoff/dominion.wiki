@@ -29,7 +29,7 @@ Bastante carbón y olor a humo en el distrito de hierro
 * El Castillo de Marmol
   * Princesa Mariella de Andurias
   * Príncipe Nikolaus Burke von Edelsteiff
-* La Iglesia del Mediodía: Iglesia a Solis, tiene a Tenebra en las catacumbas.
+* La Iglesia del Mediodía: Iglesia a Solis, una de las más relevantes del Imperio.
   * Sobre una colina en medio de uno de los parques.
   * Padre Morus, Clérigo de Solis (Luz)
   * Acólito Carlin, acólito de Solis.
