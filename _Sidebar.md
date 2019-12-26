@@ -11,6 +11,7 @@
 * [Edelsfeld](https://github.com/cberkhoff/dominion/wiki/Capital)
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
 * [Andurias](https://github.com/cberkhoff/dominion/wiki/Andurias)
+* [Heiligtum](https://github.com/cberkhoff/dominion/wiki/Heiligtum)
 
 
 [La compañía](https://github.com/cberkhoff/dominion/wiki/Compania)
