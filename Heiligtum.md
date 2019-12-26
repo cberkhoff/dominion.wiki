@@ -2,3 +2,4 @@ En el medio de un lago, unido por un único puente de 1 Km de longitud y 2 Golem
 
 Esta pequeña isla aprovecha cada espacio, apuntando a la verticalidad para la construcción. El puente de Wülgen es el único camino a la ciudad y es frecuéntemente transitado por comerciantes en caravanas que abastecen a la ciudad de alimentos y materias primas para su industria. Agentes de Heiligtum viajan por el imperio visitando orfanatos, poniéndolos a prueba y llevándose a los que demuestren potencial para ser educados en las múltiples escuelas de la ciudad.
 
+La ciudad carece de ejército e iconografía propia. Mantiene una guardia en la ciudad manejada por el consejo de escuelas, y son las escuelas las que levantan banderas y símbolos propios, dándole un aspecto colorido a la ciudad.
