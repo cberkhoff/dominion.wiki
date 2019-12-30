@@ -27,7 +27,7 @@ Los avisos oficiales se gritan por las calles principales.
 * Minas de Hierro y Estaño: Gran presencia de Enanos esclavos.
 
 * Tavernas: 
-* Oro Líquido, taverna minera.
+** Oro Líquido, taverna minera.
 * La torre azul: Hay que subir harto, pero tiene la mejor vista de la ciudad.
 * La Piedra: taberna popular, barata 
 
