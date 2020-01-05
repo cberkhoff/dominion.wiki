@@ -124,7 +124,7 @@ Hartos tiefling
 
 Clima/terreno: Volcanico, coñaripe 
 
-Theme: Frances?
+Theme: Suiza
 
 #### Andurrias
 
@@ -194,5 +194,6 @@ Saxiny
 Gautibekkr
 Norilund
 Oxi
+Vanska
 
 Biarritz, fracia
