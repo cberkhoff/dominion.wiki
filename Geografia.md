@@ -73,8 +73,7 @@ Gran bosque
 
 #### Hakenhelm
 
-Vikingos
-
+Vikingos - Suecia
 
 #### Skablitz
 
