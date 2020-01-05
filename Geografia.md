@@ -71,6 +71,11 @@ Inglaterra
 
 Gran bosque
 
+#### Hakenhelm
+
+Vikingos
+
+
 #### Skablitz
 
 Theme: Rep. Checa, Polaco
@@ -176,5 +181,19 @@ Heiligtum: En el medio de un lago, unido por un único puente de 1 Km de longitu
 * Liberia
 
 Alba
+Rheland
+Wraston
+Brugary
+-ny
+-vik
+Oslo
+Escandi-
+Nornavia
+-helm
+Teinelundr
+Saxiny
+Gautibekkr
+Norilund
+Oxi
 
 Biarritz, fracia
