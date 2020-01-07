@@ -1,4 +1,4 @@
-Es una ciudad más pequeña pero bastante adinerada. Se encuentra en las faldas de la Montañas de los Perdidos y su terreno no es tan plano como los demás, pero minas de hierro y estaño le permiten mantener una economía saludable. Otro de sus lugares de interés es el Santuario del Sol, dedicado a Solis, el cual hace la veces de orfanato, monasterio y templo de Adlerhaus. Su escudo es un Águila con una espada en sus garras.
+Es una ciudad más pequeña pero bastante adinerada. Se encuentra en las faldas de la Montañas de los Perdidos y su terreno no es tan plano como los demás, pero minas de estaño le permiten mantener una economía saludable. Otro de sus lugares de interés es el Santuario del Sol, dedicado a Solis, el cual hace la veces de orfanato, monasterio y templo de Adlerhaus. Su escudo es un Águila con una espada en sus garras.
 
 Metido en las montañas, mucho del terreno alrededor es bastante árido. Las bases de la ciudad fueron construidas hace mucho por enanos, marcando una firmeza en la estructura y una brusca arquitectura. Para mantenerse dentro de la ciudad, muchos han aprovechado la verticalidad, construyendo casas de 3 a 4 pisos apretadas dentro del centro.
 
@@ -13,22 +13,21 @@ La comida se obtiene de granjas cercanas, cuya producción de hortalizas, gallin
 
 Los avisos oficiales se gritan por las calles principales.
 
+* **Adlernest**: Castillo principal.
 
-* Templo a Bellator: Sirve de barracas también.
+* Templo a Bellator **La Casa del Martillo**: Sirve de barracas también.
 
-* Templo a Artifex: Creado por los enanos, se mantiene en pie desde hace bastante tiempo. Incrustado en la montaña, junto a la minas.
+* Templo a Artifex **La Forja**: Creado por los enanos, se mantiene en pie desde hace bastante tiempo. Incrustado en la montaña, junto a la minas.
 
-* Mansión de Stötholem
+* Mansión de **Stötholem**: uno de los 4 castillos de la ciudad.
 
-* Adlernest: Castillo principal.
-
-* Santuario del Sol: Monasterio en las afueras.
+* **Santuario del Sol**: Monasterio en las afueras.
 
 * Minas de Hierro y Estaño: Gran presencia de Enanos esclavos.
 
 * Tavernas: 
-*    * Oro Líquido, taverna minera.
-*    * La torre azul: Hay que subir harto, pero tiene la mejor vista de la ciudad.
-*    * La Piedra: taberna popular, barata 
+*    * **Oro Líquido**, taverna minera.
+*    * **La Torre Azul**: Hay que subir harto, pero tiene la mejor vista de la ciudad.
+*    * **La Piedra**: taberna popular, barata.
 
-* La plaza de las aves: lugar central, donde se arma el mercado y se dan las proclamaciones públicas.
+* **La Plaza de las Aves**: Plaza central, donde se arma el mercado y se dan las proclamaciones públicas.
