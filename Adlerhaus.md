@@ -15,7 +15,7 @@ Los avisos oficiales se gritan por las calles principales.
 
 * **Adlernest**: Castillo principal.
 
-* Templo a Bellator **La Casa del Martillo**: Sirve de barracas también.
+* Templo a Bellator **La Casa del Martillo**: Sirve de barracas, ubicado frente a la Plaza de las Aves.
 
 * Templo a Artifex **La Forja**: Creado por los enanos, se mantiene en pie desde hace bastante tiempo. Incrustado en la montaña, junto a la minas.
 
