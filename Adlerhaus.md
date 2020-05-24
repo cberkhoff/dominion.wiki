@@ -19,7 +19,7 @@ Los avisos oficiales se gritan por las calles principales.
 
 * Templo a Artifex **La Forja**: Creado por los enanos, se mantiene en pie desde hace bastante tiempo. Incrustado en la montaña, junto a la minas.
 
-* Mansión de **Stötholem**: uno de los 4 castillos de la ciudad.
+* Mansión de **Hovrik**: uno de los 4 castillos de la ciudad, incendiado y en ruinas después de que fuera atacada por aventureros.
 
 * **Santuario del Sol**: Monasterio en las afueras.
 
