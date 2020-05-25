@@ -14,7 +14,7 @@
 * [Heiligtum](https://github.com/cberkhoff/dominion/wiki/Heiligtum)
 
 
-[La compañía](https://github.com/cberkhoff/dominion/wiki/Compania)
+[Compañias](https://github.com/cberkhoff/dominion/wiki/Companias)
 
 Territorios no anexados
 * [Ruska](https://github.com/cberkhoff/dominion/wiki/Ruska)
