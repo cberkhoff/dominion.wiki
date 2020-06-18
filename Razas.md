@@ -29,6 +29,7 @@
 * Aparte de eso, son humaniformes.
 
 # Enanos
+* Espirituales, con monasterios y tradiciones, practican artes marciales.
 * Tienen su propio reino en las profundidades
 * Comercio escaso con los humanos
 * Tienen conflictos activos con los gigantes
