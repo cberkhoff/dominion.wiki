@@ -15,6 +15,7 @@ Each player starts with 1 plot point. During a session, a player can spend that 
 A player can spend no more than 1 plot point per session. You can increase this limit if you like, especially if you want the players to drive more of the story. Once every player at the table has spent a plot point, they each gain 1 plot point.
 
 **OPTION 1: WHATATWIST!**
+
 A player who spends a plot point gets to add some element to the setting or situation that the group (including you) must accept as true. For example, a player can spend a plot point and state that his or her character has found a secret door, an NPC appears, or a monster turns out to be a long-lost ally polymorphed into a horrid beast.
 
 A player who wants to spend a plot point in this way should take a minute to discuss his or her idea with everyone else at the table and get feedback before settling on a plot development.
