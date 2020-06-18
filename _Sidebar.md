@@ -12,6 +12,8 @@
 * [Rittenhof](https://github.com/cberkhoff/dominion/wiki/Rittenhof)
 * [Andurias](https://github.com/cberkhoff/dominion/wiki/Andurias)
 * [Heiligtum](https://github.com/cberkhoff/dominion/wiki/Heiligtum)
+* [Hansa](https://github.com/cberkhoff/dominion/wiki/Hansa)
+* [Amstelblitz](https://github.com/cberkhoff/dominion/wiki/Amstelblitz)
 
 
 [Compañias](https://github.com/cberkhoff/dominion/wiki/Companias)
