@@ -5,3 +5,8 @@ Altamente humano. Culto a Mater es muy fuerte.
 Relativamente pobre
 
 Varios bosques de explotacion con arboles super altos, "creados" a lo largo de muchas generaciones (para mastiles).
+
+### Ciudades:
+
+* Amstel
+* Blitzen
