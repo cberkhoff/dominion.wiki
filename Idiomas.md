@@ -1,7 +1,7 @@
 * Imperial - Común: Idioma predominante en el Imperio. Tiene algunos dialectos basados en este:
-* * Alto Imperial: Usado principalmente entre los nobles y en reuniones oficiales
-* * Comercial: Idioma principalmente usado por marineros, 
-* * Militar: Usado por soldados y mercenarios para dar órdenes en batalla
+> * Alto Imperial: Usado principalmente entre los nobles y en reuniones oficiales
+> * Comercial: Idioma principalmente usado por marineros
+> * Militar: Usado por soldados y mercenarios para dar órdenes en batalla
 * Ruski - Élfico: Idioma principal de Ruska, alfabeto similar (Cirilico)
 * Profundo - Enano: Infracomún, Deepspeech. Se escribe en runas.
 * Dracónico: Idioma del antiguo imperio, asociado al idioma arcano.
