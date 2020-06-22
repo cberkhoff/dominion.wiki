@@ -9,3 +9,5 @@ Senadores son electos por
 * Obispo de la Orden de la Luz (1)
 
 Los senadores eligen un Vocero que decide en caso de empates.
+
+Puerto mercante.
