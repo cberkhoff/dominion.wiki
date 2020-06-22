@@ -24,8 +24,5 @@ Territorios no anexados
 * [Liberia](https://github.com/cberkhoff/dominion/wiki/Liberia)
 
 [Sistema 5e](https://github.com/cberkhoff/dominion/wiki/SistemaDND5E)
-* [Variant Rules](https://github.com/cberkhoff/dominion/wiki/Rules)
-* [Razas](https://github.com/cberkhoff/dominion/wiki/Razas)
-* [Clases](https://github.com/cberkhoff/dominion/wiki/Clases)
-* [Trasfondos](https://github.com/cberkhoff/dominion/wiki/Trasfondos)
+[Sistema WFRP 4e](https://github.com/cberkhoff/dominion/wiki/SistemaWFRP4E)
 
