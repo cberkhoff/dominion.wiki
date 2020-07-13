@@ -36,7 +36,10 @@ La emperatriz determinó que cada luna glorificaría un aspecto del imperio y se
 
 Uno o más días de Calibración. Peregrinus aparece en la última noche del año.
 
-No relacionado a los dioses, estos fueron agregados después al imperio en la medida que panteones fueron anexados. 
+Las reverencias de las lunas no están directamente relacionadas a los dioses. El panteón ha anexado varios dioses desde el comienzo del imperio y sus nueve reinos.
+
+La semana tiene los siguientes dias:
+ 
 
 ## Calendario Eclesiastico
 
