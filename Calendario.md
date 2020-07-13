@@ -10,7 +10,7 @@ La emperatriz determinó que cada luna glorificaría un aspecto del imperio y se
 
 1. Opulentia - Mes del comercio y riquezas.
 
-1. Quaestio - Mes para desentrañar lo oculto. Magia. 
+1. Quaestio - Mes para desentrañar lo oculto o ambiguo. Magia. 
 
 1. Mortuus - Mes de recordar la historia y los muertos. Legado. 
 
@@ -23,6 +23,8 @@ La emperatriz determinó que cada luna glorificaría un aspecto del imperio y se
 1. Arx - Mes de sentar cimientos. Construcciones. 
 
 1. Infans - Mes de la  fertilidad y familia.
+
+1. Fabrica - Mes del oficio y trabajo.
 
 1. Auctoritas - Mes de respeto a la nobleza.
 
