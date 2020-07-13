@@ -1,25 +1,40 @@
-El imperio cuenta con 2 calendarios que se ocupan para motivos distintos. El Calendario Legal que define un año de 365 dias y el Calendario Eclesiastico que define Eras, cuya extension es variable.
+El imperio cuenta con 2 calendarios que se ocupan para motivos distintos. El Calendario Legal que define un año de 365 dias y el Calendario Eclesiástico que define Eras, cuya extension es variable.
 
 ## Calendario Legal
 
-365 dias fue el tiempo de peregrinaje del primer emperador
+La leyenda cuenta que la primera Emperatriz recorrió todo el imperio durante 365 días, acompañando a uno de los eventos astrológicos más observados, la aparición de un comenta que desde entonces se llama Peregrinus. Este evento es relativamente regular pero a veces el cometa se manifiesta un día antes, sin un mayor patrón que lo explique. El tiempo entre apariciones de este cometa define un año imperial. Dada la variabilidad del cometa, el calendario establece una duración oficial de 364 días con un día fuera del calendario llamado "La Calibración"
 
-13 Meses de 28 días basados en el ciclo lunar mas un día de calibracion.
+Los meses (28 días) también están basados en un evento astrológico, los ciclos de las 13 distintas lunas que iluminan las noches del imperio. Cada luna tiene su brillo particular pero todas comparten 4 fases de una semana (7 días) cada una; nueva, creciente, llena, menguante. No aparecen lunas durante las noches de La Calibración, lo que hace la aparición de Peregrinus espectacular. 
 
-En el Imperio este paso está ligado a Luna, la diosa, pero los meses siguen teniendo los nombres antiguos
+La emperatriz determinó que cada luna glorificaría un aspecto del imperio y serviría para recordar a sus habitantes de honrarlo. 
 
-* Dragón
-* Grifo
-* Quimera
-* Gigante
-* Troll
-* Hydra
-* Manticora
-* Kraken
-* Roc
-* Minotauro
-* Beholder
-* Fenix
+1. Opulentia - Mes del comercio y riquezas.
+
+1. Quaestio - Mes para desentrañar lo oculto. Magia. 
+
+1. Mortuus - Mes de recordar la historia y los muertos. Legado. 
+
+1. Iuris - Mes de los juramentos y leyes. 
+
+1. Navis - Mes de la exploración y barcos.
+
+1. Honoris - Mes de la disciplina y los ejércitos.
+
+1. Arx - Mes de sentar cimientos. Construcciones. 
+
+1. Infans - Mes de la  fertilidad y familia.
+
+1. Auctoritas - Mes de respeto a la nobleza.
+
+1. Deorum - Mes de veneración a los dioses.
+
+1. Tributa - Mes de los impuestos.
+
+1. Pax - Mes de la paz, el imperio y el nacionalismo. 
+
+Un dia de Calibracion
+
+No relacionado a los dioses, estos fueron agregados después al imperio en la medida que panteones fueron anexados. 
 
 ## Calendario Eclesiastico
 
