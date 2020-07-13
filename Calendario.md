@@ -2,9 +2,9 @@ El imperio cuenta con 2 calendarios que se ocupan para motivos distintos. El Cal
 
 ## Calendario Legal
 
-La leyenda cuenta que la primera Emperatriz recorrió todo el imperio durante 365 días, acompañando a uno de los eventos astrológicos más observados, la aparición de un comenta que desde entonces se llama Peregrinus. Este evento es relativamente regular pero a veces el cometa se manifiesta un día antes, sin un mayor patrón que lo explique. El tiempo entre apariciones de este cometa define un año imperial. Dada la variabilidad del cometa, el calendario establece una duración oficial de 364 días con un día fuera del calendario llamado "La Calibración"
+La leyenda cuenta que la primera Emperatriz recorrió todo el imperio durante 365 días, acompañando a uno de los eventos astrológicos más observados, la aparición de un comenta que desde entonces se llama Peregrinus. Este evento es relativamente regular pero a veces el cometa se manifiesta un día antes, sin un mayor patrón que lo explique. El tiempo entre apariciones de este cometa define un año imperial. Dada la variabilidad del cometa, el calendario establece una duración oficial de 364 días con uno o mas días fuera del calendario llamado "La Calibración"
 
-Los meses (28 días) también están basados en un evento astrológico, los ciclos de las 13 distintas lunas que iluminan las noches del imperio. Cada luna tiene su brillo particular pero todas comparten 4 fases de una semana (7 días) cada una; nueva, creciente, llena, menguante. No aparecen lunas durante las noches de La Calibración, lo que hace la aparición de Peregrinus espectacular. 
+Los meses (28 días) también están basados en un evento astrológico, los ciclos de las 13 distintas lunas que iluminan las noches del imperio. Cada luna tiene un leve brillo o características particulares pero todas comparten 4 fases de una semana (7 días) cada una; nueva, creciente, llena, menguante. No aparecen lunas durante las noches de La Calibración, lo que hace la aparición de Peregrinus espectacular. 
 
 La emperatriz determinó que cada luna glorificaría un aspecto del imperio y serviría para recordar a sus habitantes de honrarlo. 
 
@@ -32,7 +32,7 @@ La emperatriz determinó que cada luna glorificaría un aspecto del imperio y se
 
 1. Pax - Mes de la paz, el imperio y el nacionalismo. 
 
-Un dia de Calibracion
+Uno o más días de Calibración. Peregrinus aparece en la última noche del año.
 
 No relacionado a los dioses, estos fueron agregados después al imperio en la medida que panteones fueron anexados. 
 
