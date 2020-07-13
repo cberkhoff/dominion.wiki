@@ -39,6 +39,14 @@ Uno o más días de Calibración. Peregrinus aparece en la última noche del añ
 Las reverencias de las lunas no están directamente relacionadas a los dioses. El panteón ha anexado varios dioses desde el comienzo del imperio y sus nueve reinos.
 
 La semana tiene los siguientes dias:
+
+1. Primis
+1. Secundus
+1. Tertium
+1. Quartus
+1. Quintus
+1. Sextus
+1. Septima: Día de veneración
  
 
 ## Calendario Eclesiastico
