@@ -10,7 +10,7 @@ La emperatriz determinó que cada luna glorificaría un aspecto del imperio y se
 
 1. Opulentia - Mes del comercio y riquezas.
 
-1. Quaestio - Mes para desentrañar lo oculto o ambiguo. Magia. 
+1. Erudio - Mes para desentrañar lo oculto o ambiguo. Magia. 
 
 1. Mortuus - Mes de recordar la historia y los muertos. Legado. 
 
